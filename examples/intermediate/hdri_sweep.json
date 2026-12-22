@@ -1,0 +1,50 @@
+[
+  {
+    "label": "window key azimuth -110",
+    "preset": "environment_studio",
+    "args": [
+      "--hdri",
+      "out/window.hdr",
+      "--hdri-key-azimuth",
+      "-110",
+      "--hdri-stops",
+      "0"
+    ]
+  },
+  {
+    "label": "window key azimuth -70",
+    "preset": "environment_studio",
+    "args": [
+      "--hdri",
+      "out/window.hdr",
+      "--hdri-key-azimuth",
+      "-70",
+      "--hdri-stops",
+      "0"
+    ]
+  },
+  {
+    "label": "window key azimuth -30",
+    "preset": "environment_studio",
+    "args": [
+      "--hdri",
+      "out/window.hdr",
+      "--hdri-key-azimuth",
+      "-30",
+      "--hdri-stops",
+      "0"
+    ]
+  },
+  {
+    "label": "window key azimuth +45",
+    "preset": "environment_studio",
+    "args": [
+      "--hdri",
+      "out/window.hdr",
+      "--hdri-key-azimuth",
+      "45",
+      "--hdri-stops",
+      "0"
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "warm_cool",
+  "title": "Warm key, cool rim",
+  "description": "Colour contrast instead of brightness contrast: a 3200 K key, a 7500 K rim and cool ambient fill, with the camera balanced between them at 4400 K so the key reads warm and the rim reads cool.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 2.2,
+      "kelvin": 3200,
+      "azimuth": -50,
+      "elevation": 25,
+      "distance": 4.5
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 4.0,
+      "kelvin": 7500,
+      "azimuth": 35,
+      "elevation": 10,
+      "distance": 5.5,
+      "stops": -2.5
+    },
+    {
+      "name": "Rim",
+      "role": "rim",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.7,
+        2.2
+      ],
+      "kelvin": 7500,
+      "azimuth": 145,
+      "elevation": 35,
+      "distance": 4.5,
+      "stops": 0.5
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -5.0,
+    "kelvin": 9000
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "roughness": 0.8
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "white_balance": 4400
+  }
+}

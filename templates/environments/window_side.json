@@ -1,0 +1,23 @@
+{
+  "schema": "cinematic-lighting/environment/1",
+  "name": "window_side",
+  "description": "One tall cool window at camera left with a warm, dim room around it. A gradient across the window makes its reflection in glossy surfaces fall off instead of reading as a flat white panel.",
+  "ambient": {
+    "stops": -3.5,
+    "top": 0.6,
+    "bottom": 0.8,
+    "kelvin": 3400
+  },
+  "emitters": [
+    {
+      "azimuth": -70,
+      "elevation": 20,
+      "width": 50,
+      "height": 60,
+      "stops": 0.0,
+      "kelvin": 7000,
+      "feather": 0.05,
+      "gradient": 0.6
+    }
+  ]
+}

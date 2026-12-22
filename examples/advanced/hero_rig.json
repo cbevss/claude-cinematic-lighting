@@ -1,0 +1,177 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "hero_tonic",
+  "title": "Hero product, warm key and cool edges",
+  "description": "A warm soft key from camera left, two cool gridded strips for edges, a soft top, a fill that glossy rays cannot see, a gradient on the sweep from a light linked to the sweep alone, and a small accent linked to the cap alone.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        2.6,
+        3.2
+      ],
+      "azimuth": -48,
+      "elevation": 30,
+      "distance": 4.0,
+      "kelvin": 4300
+    },
+    {
+      "name": "Edge L",
+      "role": "strip",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.35,
+        3.6
+      ],
+      "azimuth": -132,
+      "elevation": 8,
+      "distance": 3.6,
+      "stops": 0.5,
+      "kelvin": 7500,
+      "spread": 90,
+      "link": {
+        "exclude_receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Edge R",
+      "role": "strip",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.35,
+        3.6
+      ],
+      "azimuth": 128,
+      "elevation": 8,
+      "distance": 3.6,
+      "stops": 0.0,
+      "kelvin": 7500,
+      "spread": 90,
+      "link": {
+        "exclude_receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Top",
+      "role": "overhead",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        3.0,
+        2.0
+      ],
+      "azimuth": 10,
+      "elevation": 75,
+      "distance": 4.5,
+      "stops": -1.5,
+      "link": {
+        "exclude_receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        3.0,
+        2.0
+      ],
+      "azimuth": 35,
+      "elevation": 8,
+      "distance": 4.5,
+      "stops": -2.0,
+      "kelvin": 5600,
+      "visible": {
+        "glossy": false
+      }
+    },
+    {
+      "name": "Sweep glow",
+      "role": "background",
+      "type": "SPOT",
+      "cone": 75,
+      "blend": 1.0,
+      "radius": 0.3,
+      "azimuth": 15,
+      "elevation": -10,
+      "distance": 3.4,
+      "aim": [
+        0.4,
+        5.0,
+        1.0
+      ],
+      "stops": 0.0,
+      "kelvin": 6500,
+      "visible": {
+        "glossy": false
+      },
+      "link": {
+        "receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Cap accent",
+      "role": "accent",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.4,
+        0.4
+      ],
+      "azimuth": 70,
+      "elevation": 45,
+      "distance": 3.0,
+      "stops": 0.0,
+      "aim": [
+        -0.2,
+        0.0,
+        0.75
+      ],
+      "spread": 60,
+      "link": {
+        "receivers": [
+          "Cap"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -6.5
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.09,
+      0.085,
+      0.08
+    ],
+    "roughness": 0.6,
+    "width": 18.0,
+    "front": 8.0,
+    "back": 6.0,
+    "height": 8.0,
+    "bend_radius": 2.5
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "white_balance": 5000
+  }
+}

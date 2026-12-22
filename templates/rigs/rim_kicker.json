@@ -1,0 +1,64 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "rim_kicker",
+  "title": "Rim and kicker",
+  "description": "Edge light as the subject: a strip rim behind camera left and a lower kicker behind camera right, both over a soft top key that is deliberately held 1.5 stops under normal exposure.",
+  "key_stops": -1.5,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 3.0,
+      "azimuth": -15,
+      "elevation": 55,
+      "distance": 5.0
+    },
+    {
+      "name": "Rim",
+      "role": "rim",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.6,
+        2.4
+      ],
+      "azimuth": -150,
+      "elevation": 30,
+      "distance": 4.5,
+      "stops": 2.0
+    },
+    {
+      "name": "Kicker",
+      "role": "kicker",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.6,
+        2.0
+      ],
+      "azimuth": 125,
+      "elevation": 5,
+      "distance": 4.5,
+      "stops": 1.5
+    }
+  ],
+  "environment": {
+    "type": "none"
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.03,
+      0.03,
+      0.035
+    ],
+    "roughness": 0.8
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

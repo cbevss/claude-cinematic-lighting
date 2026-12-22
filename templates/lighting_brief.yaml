@@ -1,0 +1,29 @@
+# One per shot or per set-up. Fill it in before touching a light; review the render against it.
+schema: cinematic-lighting/brief/1
+shot: "S010 hero, bottle on sweep"
+intent: "Cold glass, warm hand: the product feels chilled inside a late-afternoon room."
+subject:
+  objects: [Bottle, Cap]
+  surfaces: [glossy plastic, brushed metal]   # decides whether to design reflections or shading
+  must_read: ["label panel", "cap edge", "silhouette against background"]
+motivation:
+  source: "window, camera left"                 # what in the story would cast the key
+  time_of_day: late afternoon
+key:
+  azimuth_deg: -48          # 0 = from the camera, negative = camera left, 180 = behind
+  elevation_deg: 30
+  apparent_size_deg: 40     # hardness: under 3 hard, 12-35 medium-soft, over 35 soft
+contrast:
+  key_fill_ratio: 4         # (key + fill) : fill
+  background_stops_vs_key: -2.0
+  rim_stops_vs_key: 0.5
+colour:
+  key_kelvin: 4300
+  rim_kelvin: 7500
+  camera_white_balance_kelvin: 5000
+view_transform: AgX
+acceptance:
+  - "No clipped pixels on the label panel."
+  - "Product edge separates from the background on both sides."
+  - "Metered key : fill within 0.3 stop of the brief."
+  - "Every highlight on the product can be traced to a named source."

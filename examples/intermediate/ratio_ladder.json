@@ -1,0 +1,34 @@
+[
+  {
+    "label": "2:1",
+    "preset": "examples/intermediate/side_key.json",
+    "args": [
+      "--key-fill-ratio",
+      "2"
+    ]
+  },
+  {
+    "label": "4:1",
+    "preset": "examples/intermediate/side_key.json",
+    "args": [
+      "--key-fill-ratio",
+      "4"
+    ]
+  },
+  {
+    "label": "8:1",
+    "preset": "examples/intermediate/side_key.json",
+    "args": [
+      "--key-fill-ratio",
+      "8"
+    ]
+  },
+  {
+    "label": "16:1",
+    "preset": "examples/intermediate/side_key.json",
+    "args": [
+      "--key-fill-ratio",
+      "16"
+    ]
+  }
+]

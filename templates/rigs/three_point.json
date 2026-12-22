@@ -1,0 +1,59 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "three_point",
+  "title": "Three-point, 3:1",
+  "description": "Key, fill and back light. The fill sits one stop under the key (2:1 by the source method, 3:1 as key plus fill to fill) and the back light half a stop over it. Change the contrast with --key-fill-ratio without touching positions.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 2.0,
+      "azimuth": -40,
+      "elevation": 35,
+      "distance": 4.5
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 3.5,
+      "azimuth": 30,
+      "elevation": 5,
+      "distance": 5.0,
+      "stops": -1.0
+    },
+    {
+      "name": "Back",
+      "role": "back",
+      "type": "AREA",
+      "shape": "DISK",
+      "size": 0.9,
+      "azimuth": 155,
+      "elevation": 50,
+      "distance": 5.0,
+      "stops": 0.5
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -6.0
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "roughness": 0.7
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

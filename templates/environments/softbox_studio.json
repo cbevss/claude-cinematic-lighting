@@ -1,0 +1,36 @@
+{
+  "schema": "cinematic-lighting/environment/1",
+  "name": "softbox_studio",
+  "description": "Dark studio with a softbox key at camera left, a strip at camera right rear and an overhead bank. Levels are stops relative to unit exposure at world strength 1.",
+  "ambient": {
+    "stops": -4.5,
+    "top": 1.5,
+    "bottom": 0.5
+  },
+  "emitters": [
+    {
+      "azimuth": -45,
+      "elevation": 35,
+      "width": 38,
+      "height": 30,
+      "stops": 0.0,
+      "feather": 0.08
+    },
+    {
+      "azimuth": 125,
+      "elevation": 12,
+      "width": 9,
+      "height": 60,
+      "stops": -0.5,
+      "feather": 0.1
+    },
+    {
+      "azimuth": 0,
+      "elevation": 85,
+      "width": 70,
+      "height": 45,
+      "stops": -1.5,
+      "feather": 0.15
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "product_softbox",
+  "title": "Product studio",
+  "description": "Tabletop product on a white sweep: a large softbox key, two strip lights for edge highlights, an overhead bank for the top surfaces, a fill that is hidden from reflections, and a background light linked to the sweep alone to draw a gradient behind the product.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Softbox",
+      "role": "key",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        3.2,
+        2.4
+      ],
+      "azimuth": -50,
+      "elevation": 35,
+      "distance": 4.0
+    },
+    {
+      "name": "Strip L",
+      "role": "strip",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.5,
+        3.6
+      ],
+      "azimuth": -125,
+      "elevation": 5,
+      "distance": 3.6,
+      "stops": 0.0,
+      "link": {
+        "exclude_receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Strip R",
+      "role": "strip",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.5,
+        3.6
+      ],
+      "azimuth": 120,
+      "elevation": 5,
+      "distance": 3.6,
+      "stops": -0.5,
+      "link": {
+        "exclude_receivers": [
+          "backdrop"
+        ]
+      }
+    },
+    {
+      "name": "Overhead",
+      "role": "overhead",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        4.0,
+        3.0
+      ],
+      "azimuth": 0,
+      "elevation": 78,
+      "distance": 4.5,
+      "stops": -1.0
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        3.0,
+        2.0
+      ],
+      "azimuth": 35,
+      "elevation": 10,
+      "distance": 4.5,
+      "stops": -2.0,
+      "visible": {
+        "glossy": false
+      }
+    },
+    {
+      "name": "Background",
+      "role": "background",
+      "type": "SPOT",
+      "cone": 70,
+      "blend": 1.0,
+      "radius": 0.3,
+      "azimuth": 0,
+      "elevation": -25,
+      "distance": 3.2,
+      "aim": [
+        0.0,
+        5.0,
+        1.6
+      ],
+      "stops": 0.0,
+      "visible": {
+        "glossy": false
+      },
+      "link": {
+        "receivers": [
+          "backdrop"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -7.0
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.8,
+      0.8,
+      0.8
+    ],
+    "roughness": 0.5,
+    "width": 18.0,
+    "front": 8.0,
+    "back": 5.0,
+    "height": 8.0,
+    "bend_radius": 2.5
+  },
+  "look": {
+    "view_transform": "Khronos PBR Neutral",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

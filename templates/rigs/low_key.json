@@ -1,0 +1,66 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "low_key",
+  "title": "Low key, 8:1",
+  "description": "A gridded key from the side, a fill 2.8 stops under it (8:1 as key plus fill to fill) and a strip kicker on the shadow side to hold the outline against a dark backdrop.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        1.2,
+        1.6
+      ],
+      "spread": 90,
+      "azimuth": -65,
+      "elevation": 30,
+      "distance": 4.0
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 4.0,
+      "azimuth": 20,
+      "elevation": 0,
+      "distance": 5.5,
+      "stops": -2.807
+    },
+    {
+      "name": "Kicker",
+      "role": "kicker",
+      "type": "AREA",
+      "shape": "RECTANGLE",
+      "size": [
+        0.5,
+        2.2
+      ],
+      "spread": 90,
+      "azimuth": 130,
+      "elevation": 10,
+      "distance": 4.5,
+      "stops": -0.5
+    }
+  ],
+  "environment": {
+    "type": "none"
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.04,
+      0.04,
+      0.045
+    ],
+    "roughness": 0.8
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

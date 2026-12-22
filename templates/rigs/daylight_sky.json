@@ -1,0 +1,32 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "daylight_sky",
+  "title": "Daylight sky",
+  "description": "Blender's Sky Texture as the only source: a sun 35 degrees up over camera left with skylight as fill. The sky node outputs real-world radiance, so its strength is scaled down until a sun-facing card sits at key level.",
+  "key_stops": 0.0,
+  "lights": [],
+  "environment": {
+    "type": "sky",
+    "stops": 0.0,
+    "sun_elevation": 35.0,
+    "sun_azimuth": -55.0,
+    "camera_visible": true
+  },
+  "backdrop": {
+    "type": "floor",
+    "color": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "roughness": 0.7,
+    "width": 200.0,
+    "front": 20.0,
+    "back": 100.0
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

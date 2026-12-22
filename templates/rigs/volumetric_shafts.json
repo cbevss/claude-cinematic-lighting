@@ -1,0 +1,73 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "volumetric_shafts",
+  "title": "Volumetric shafts",
+  "description": "A hard side-back spot through a slatted gobo and a shallow slab of haze. Sheets of light read as shafts when the camera looks nearly along them and the haze is not much deeper than the subject; the fill is hidden from the haze so that it lifts the subject without greying the air.",
+  "key_stops": 2.0,
+  "lights": [
+    {
+      "name": "Shaft",
+      "role": "key",
+      "type": "SPOT",
+      "cone": 55,
+      "blend": 0.3,
+      "radius": 0.03,
+      "azimuth": 80,
+      "elevation": 30,
+      "distance": 9.0,
+      "gobo": {
+        "pattern": "slats",
+        "count": 10,
+        "open": 0.3,
+        "distance": 3.0,
+        "size": 3.0
+      }
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 4.0,
+      "azimuth": -30,
+      "elevation": 15,
+      "distance": 5.5,
+      "stops": -3.5,
+      "visible": {
+        "volume_scatter": false
+      }
+    }
+  ],
+  "environment": {
+    "type": "none"
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.012,
+      0.012,
+      0.014
+    ],
+    "roughness": 0.8,
+    "width": 24.0,
+    "front": 9.0,
+    "back": 9.0,
+    "height": 9.0,
+    "bend_radius": 2.5
+  },
+  "haze": {
+    "transmittance": 0.6,
+    "over": 8.0,
+    "anisotropy": 0.5,
+    "size": [
+      22.0,
+      4.0,
+      10.0
+    ]
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

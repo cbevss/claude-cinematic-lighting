@@ -1,0 +1,48 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "side_key_ladder",
+  "title": "Side key and fill",
+  "description": "A side key and a frontal fill on a dark sweep, so that a change of ratio is visible on the shadow side.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 2.0,
+      "azimuth": -80,
+      "elevation": 25,
+      "distance": 4.5
+    },
+    {
+      "name": "Fill",
+      "role": "fill",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 3.5,
+      "azimuth": 15,
+      "elevation": 5,
+      "distance": 5.0,
+      "stops": -1.0
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -8.0
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.08,
+      0.08,
+      0.08
+    ],
+    "roughness": 0.8
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}

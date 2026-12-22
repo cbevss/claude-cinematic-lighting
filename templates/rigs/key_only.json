@@ -1,0 +1,37 @@
+{
+  "schema": "cinematic-lighting/rig/1",
+  "name": "key_only",
+  "title": "Single soft key",
+  "description": "One medium-soft source 45 degrees to camera left and 35 degrees up. The starting point for every other rig: place and size the key first, then add only what the shot still needs.",
+  "key_stops": 0.0,
+  "lights": [
+    {
+      "name": "Key",
+      "role": "key",
+      "type": "AREA",
+      "shape": "SQUARE",
+      "size": 2.0,
+      "azimuth": -45,
+      "elevation": 35,
+      "distance": 4.5
+    }
+  ],
+  "environment": {
+    "type": "color",
+    "stops": -6.0
+  },
+  "backdrop": {
+    "type": "sweep",
+    "color": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "roughness": 0.7
+  },
+  "look": {
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0
+  }
+}
